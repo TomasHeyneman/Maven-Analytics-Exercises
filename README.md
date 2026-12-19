@@ -6,7 +6,7 @@ A collection of data analysis exercises from [Maven Analytics](https://www.maven
 
 | Exercise | Description | Tools |
 |---|---|---|
-| Mobile game DAU targets | Calculate monthly average daily active users and check each month against a target of 105% of the previous three months' average | Python (pandas), Power Query |
+| Mobile game DAU targets | Calculate monthly average daily active users and check each month against a target of 105% of the previous three months' average | Python (pandas) |
 
 More exercises will be added over time.
 
